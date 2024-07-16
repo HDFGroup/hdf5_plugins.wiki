@@ -12,6 +12,7 @@ The agenda and any cancellations will be posted below and on the forum, usually 
 * Governance (where put docs? - wiki?)
 * Who wants to contribute?
 * Repo reorganization
-* CI
+* Supported platforms and compilers
+* CI - Do we have enough?
 * How do we manage compression libraries? (more challenging than managing filter code)
 * Do we need to add any new plugins for the 1.14.5 release?
