@@ -7,3 +7,11 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 The agenda and any cancellations will be posted below and on the forum, usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
 # 18 July 2024
+
+## Agenda
+* Governance (where put docs? - wiki?)
+* Who wants to contribute?
+* Repo reorganization
+* CI
+* How do we manage compression libraries? (more challenging than managing filter code)
+* Do we need to add any new plugins for the 1.14.5 release?
