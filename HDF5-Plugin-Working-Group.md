@@ -10,9 +10,53 @@ The agenda and any cancellations will be posted below and on the forum, usually 
 
 ## Agenda
 * Governance (where put docs? - wiki?)
+  * This repository - (wiki, issues, pull requests)
+  * heps (https://github.com/HDFGroup/heps) - for more formal things
 * Who wants to contribute?
+  * Allen, me
 * Repo reorganization
 * Supported platforms and compilers
 * CI - Do we have enough?
 * How do we manage compression libraries? (more challenging than managing filter code)
 * Do we need to add any new plugins for the 1.14.5 release?
+
+# Overall Goals
+* One-stop shopping for official filters
+* Maintain high quality filters
+  * Alignment with h5py, netCDF, BLOSC, Conda, Debian, other installers
+    * How do we deal with Matlab, IDL, older versions, etc.?
+  * Uniform install locations, or at least best practices
+  * How handle versioning?
+* Clearly indicate which filters are "highly supported"
+* Long-term HDF5 file maintenance (storing filter provenance)
+* Improve documentation
+
+## Random notes
+* Many versions of filters in the wild, which is a problem (Elena)
+* Need to support more filters (Elena)
+* Two parts to a filter - filter itself and compression library (Allen)
+  * This repo is only about filters, not libraries
+* Need guidance for what constitutes a "proper filter"
+  * Code quality, examples, etc.
+  * Could go over this as a part of assigning a filter ID number
+  * Though this shouldn't be mandatory (some filters may be private)
+* Need to move the filter ID list here
+  * Turn it into a matrix w/ person responsible, supported compression library version(s), etc.
+* Cross-platform builds are difficult for some filters
+  * Is this okay?
+  * Need to document supported compilers and platforms
+  * Do we support the Autotools?
+    * I hope not (Dana)
+* Two levels of filters
+  * Special filters that we carefully maintain and care about (h5py filters, etc.)
+  * Community filters that are best-effort
+* What about external software like hsds? How do we help them deal with compressed HDF5 data?
+* Which filters are maintained/community?
+  * Community: MAFISC, SZ
+  * Maintained: Everything else
+
+## To-Do
+* Create basic documentation about purpose of repo, etc.
+* Separate existing filters into "highly maintained" and "community"
+* Make a list of existing filters that should be added to the "community" section
+* Maintain filter ID list via this repo
