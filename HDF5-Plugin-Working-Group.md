@@ -8,7 +8,25 @@ The agenda and any cancellations will be posted below and on the forum, usually 
 
 # 15 August 2024
 
-I am out of the office on the second Thursday of the month, so the meeting will be moved to the 15th.
+## Agenda
+* Who needs to be a CODEOWNER?
+* Create a to-do list for CI
+  * Why is the existing CI failing and what is the timeline for resolution?
+  * Do we do CI here or in the HDF5 repo? Both?
+  * Which branches? develop? 1.14? 1.14.x releases?
+  * Is the CI sufficient or should it be expanded?
+* Look over existing issues
+* Are all the non-supported filters in the filter list community filters?
+  * We should create a directory and README for them
+* What are critical issues for the 1.14.5 release in September?
+  * Roughly one month of development time to go, so we need to get any issues sorted ASAP
+
+## To-Do
+### Last week
+* Create basic documentation about purpose of repo, etc.
+* Separate existing filters into "supported" and "community" (community - DONE, supported - pending working CI)
+* Make a list of existing filters that should be added to the "community" section
+* Maintain filter ID list via this repo (list is already in `docs`, should probably be moved to the root)
 
 # 18 July 2024
 
