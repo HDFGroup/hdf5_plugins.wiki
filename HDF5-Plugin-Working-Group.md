@@ -21,6 +21,24 @@ The agenda and any cancellations will be posted below and on the forum, usually 
 * What are critical issues for the 1.14.5 release in September?
   * Roughly one month of development time to go, so we need to get any issues sorted ASAP
 
+## Notes
+* Don't move the supported filters to a common directory (at least not yet), as this will complicate the CMake code
+* We need to investigate the LZ4 filter to see if it adds extra bytes (issue #134)
+* Allen says the CI will be fixed today
+* CI does two things:
+  * Check if it can open a dataset in a test file
+  * Do a repack and make sure it can open it
+* This is pretty minimal and probably not enough
+  * Do chunk extraction
+  * Test a wider variety of data
+  * Test group names?
+* Which branches?
+  * HDF5 runs these tests as a part of its CI, so tests added here will run in that branch
+  * develop and latest for-release branch (currently 1.14)
+* Add Elena and Quincey to CODEOWNERS, also HDFG devs as per HDF5
+* Any other outstanding issues?
+  * No?
+
 ## To-Do
 ### Last week
 * Create basic documentation about purpose of repo, etc.
@@ -28,6 +46,8 @@ The agenda and any cancellations will be posted below and on the forum, usually 
 * Make a list of existing filters that should be added to the "community" section
 * Maintain filter ID list via this repo (list is already in `docs`, should probably be moved to the root)
 ### This week
+* Need to document the filter parameters each filter uses
+* Create CI badges (Windows, MacOS, Linux, develop/1.14, etc.)
 
 # 18 July 2024
 
