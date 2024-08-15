@@ -27,6 +27,7 @@ The agenda and any cancellations will be posted below and on the forum, usually 
 * Separate existing filters into "supported" and "community" (community - DONE, supported - pending working CI)
 * Make a list of existing filters that should be added to the "community" section
 * Maintain filter ID list via this repo (list is already in `docs`, should probably be moved to the root)
+### This week
 
 # 18 July 2024
 
