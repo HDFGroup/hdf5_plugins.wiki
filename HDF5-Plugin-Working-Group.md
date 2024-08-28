@@ -6,6 +6,13 @@ Zoom link: https://us06web.zoom.us/j/89601195963
 
 The agenda and any cancellations will be posted below and on the forum, usually on Monday. If you have any action items to discuss, please email derobins at hdfgroup dot org to get them added to the agenda. If there are no pressing issues by Monday, the meeting may be cancelled.
 
+# 12 September 2024
+
+## Agenda
+* Release tasks for the 1.14.5 release
+
+## Notes
+
 # 15 August 2024
 
 ## Agenda
