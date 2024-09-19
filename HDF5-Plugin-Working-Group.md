@@ -18,6 +18,8 @@ The agenda and any cancellations will be posted below and on the forum, usually 
 ## Notes
 * Plugin signing
   * A-OK says Allen
+* BLOSC2 has issues with ARM Mac and won't be included there
+  * Allen will hassle Francesc
 
 ## Notes
 
