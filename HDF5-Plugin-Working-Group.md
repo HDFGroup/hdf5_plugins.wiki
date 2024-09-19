@@ -16,6 +16,10 @@ The agenda and any cancellations will be posted below and on the forum, usually 
 * Are signed plugins working for the 1.14.5 release?
 
 ## Notes
+* Plugin signing
+  * A-OK says Allen
+
+## Notes
 
 # 15 August 2024
 
