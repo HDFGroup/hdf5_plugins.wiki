@@ -14,7 +14,8 @@ The agenda and any cancellations will be posted below and on the forum, usually 
 * Go over existing documentation
 * Create a plan for the 1.16.0 release
   * Are there any special considerations given this will be a major release?
-* Talk about a possible Bit Grooming filter
+* Talk about a possible Bit Grooming filter (Here? In the HDF5 library? Is this in NetCDF?)
+  * https://gmd.copernicus.org/articles/9/3199/2016/
 
 # 19 September 2024
 
