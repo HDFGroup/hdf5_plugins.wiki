@@ -10,6 +10,12 @@ The agenda and any cancellations will be posted below and on the forum, usually 
 
 # 10 October 2024
 
+## Agenda
+* Go over existing documentation
+* Create a plan for the 1.16.0 release
+  * Are there any special considerations given this will be a major release?
+* Talk about a possible BitGrooming filter
+
 # 19 September 2024
 
 ## Agenda
