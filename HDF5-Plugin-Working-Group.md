@@ -17,6 +17,42 @@ The agenda and any cancellations will be posted below and on the forum, usually 
 * Talk about a possible Bit Grooming filter (Here? In the HDF5 library? Is this in NetCDF?)
   * https://gmd.copernicus.org/articles/9/3199/2016/
 
+## Notes
+### Go over existing documentation
+* Should add a table for the maintained filters in the main RELEASE.md file
+* Need to be clear about separation between HDF5 filter code and compression libraries
+  * We do save compression library code for some filters
+  * Need a policy for this
+* Should probably add a column for 'platforms supported'
+* We need to be clear about what 'not supported' means
+* Should mention the hdf5plugin Python repo and make it clear about the differences (talk to maintainers)
+* Elena says we should look at the `binwalk` utility to see if it can detect compressed chunks in HDF5 files
+* Should talk to conda, etc. maintainers about their strategy for deploying plugins
+* We should reconsider building more compression algorithms into the HDF5 library
+  * Would be handy for users
+  * More people would be willing to use the fancier filters
+  * Having so many library dependencies would be a pain
+* Discussion from Peter Lindstrom's questions:
+  * We should add a filter name lookup table to h5dump, etc. so it emits more useful compression info
+  * We should evaluate adding filter names to the filter object header message
+  * The filter parameters should be more easily interpreted by the plugins /tools /users
+  * An array of 32-bit unsigned ints is really limiting for the filter parameters
+  * We should re-evaluate the filter interface for HDF5 2.0
+### Create a plan for the 1.16.0 release
+* Nothing special necessary for 1.16
+* Will need to come up with a versioning scheme for 2.0.0
+### Talk about a possible Bit Grooming filter
+* NetCDF guys say this is in NetCDF, not implemented as a filter since the output are valid IEEE floating-point numbers
+* General agreement that this would be a useful thing to add to the library
+* Should be implemented as a filter with a no-op decompress callback for provenance purposes
+* People usually do bit grooming, then shuffle, then compression
+* More work to add testing than the actual feature
+* Peter Lindstrom suggested this implementation: https://gmd.copernicus.org/articles/14/377/2021/
+### Bonus discussion - HDF4 NetCDF API removal
+* Announced the removal of the NetCDF API
+* Elena says that problems tend to be found via the NetCDF test program and not the main HDF4 tests
+
+
 # 19 September 2024
 
 ## Agenda
